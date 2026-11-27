@@ -106,7 +106,9 @@
 					</div>
 					<br>
 					<p class="card-item-eventos">Ubicación: {{evento.lugar}}</p>
-					<p class="card-text-noticias">{{evento.descripcion|richtext}}</p>
+					<div class="card-text-noticias">
+						<p>{{evento.descripcion|richtext}}</p>
+					</div>
 					{% if evento.formulario %}
 						<div class="row centrar">
 							<a href="{{evento.formulario}}" class="btn btn-noticias">¡Inscribite!</a>
@@ -143,7 +145,7 @@
 						</a>
 					{% endif %}
 					<span>
-						<button id="pagina-actual" type="button" class="btn btn-noticias disabled">{{ noticias.number }}</button>
+						<button id="pagina-actual" type="button" class="btn btn-noticias disabled">{{ eventos.number }}</button>
 					</span>
 					{% if eventos.has_next %}
 						<a class="btn btn-noticias" href="?page={{ eventos.next_page_number }}&categoria={{ request.GET.categoria }}&fecha_desde={{ request.GET.fecha_desde }}&fecha_hasta={{ request.GET.fecha_hasta }}">

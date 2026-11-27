@@ -2,6 +2,7 @@ from datetime import date, datetime, time, timezone
 
 from django.db import models
 from django.core.paginator import Paginator
+from django.core.validators import MaxLengthValidator
 from django.utils import timezone
 
 from urllib3 import request
@@ -224,7 +225,6 @@ class EventosIndexPage(Page):
         # Filtro rango de fechas
         fecha_desde = request.GET.get("fecha_desde")
         fecha_hasta = request.GET.get("fecha_hasta")
-        print(fecha_desde)
         if fecha_desde:
             eventos = eventos.filter(
                 fecha__gte=fecha_desde
@@ -249,7 +249,9 @@ class EventoPage(Page):
         ('Presencial', 'Presencial'),
         ('Virtual', 'Virtual'),
     ]
-    descripcion=RichTextField()
+    descripcion = RichTextField(
+        validators=[MaxLengthValidator(300)]
+    )
     formulario=models.URLField(null=True, blank=True)
     categoria = models.ForeignKey(
         CategoriaEvento,

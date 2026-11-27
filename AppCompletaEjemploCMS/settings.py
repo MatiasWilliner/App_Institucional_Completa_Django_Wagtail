@@ -20,6 +20,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'django.contrib.sitemaps',
     # Aplicaciones propias
     'app_contacto',
     'app_general',
@@ -67,7 +68,8 @@ TEMPLATES = [
             os.path.join(BASE_DIR, 'app_contacto', 'templates'),
             os.path.join(BASE_DIR, 'app_novedades', 'templates'),
             os.path.join(BASE_DIR, 'app_trabajo', 'templates'),
-            os.path.join(BASE_DIR, 'app_general', 'templates'),],
+            os.path.join(BASE_DIR, 'app_general', 'templates'),
+            os.path.join(BASE_DIR, 'templates'),],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

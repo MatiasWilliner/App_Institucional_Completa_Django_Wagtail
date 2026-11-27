@@ -2,6 +2,7 @@ from datetime import date
 
 from django.db import models
 from django.core.paginator import Paginator
+from django.core.validators import MaxLengthValidator
 
 from urllib3 import request
 from wagtail.snippets.models import register_snippet
@@ -125,7 +126,9 @@ class AreasIndexPage(Page):
 # Una page es un tipo de contenido que puede ser creado y gestionado en el CMS de Wagtail
 class AreaPage(Page):
     # Campos de la página de areas
-    descripcion = RichTextField()
+    descripcion = RichTextField(
+        validators=[MaxLengthValidator(300)]
+    )
     imagen = models.ForeignKey(
         get_image_model(),
         on_delete=models.SET_NULL,

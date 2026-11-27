@@ -312,6 +312,13 @@ input#fecha-desde{
 		margin-top: 2%;
 		margin-bottom: 10%;
 	}
+	.body-imagen-texto {
+        font-size: 0px;
+    }
+	.container-imagen-texto img {
+        vertical-align: middle;
+        padding-bottom: 10px;
+    }
 	/* estilos barra de filtros */
 	.navbar-brand-noticias {
         height: 10px !important;
@@ -463,6 +470,9 @@ input#fecha-desde{
 	.btn-noticias {
     	left: 0%;
 	}
+	.body-imagen-texto {
+        font-size: 0px;
+    }
 	/* estilos barra de filtros */
 	.navbar-brand-noticias {
         height: 10px !important;
@@ -496,7 +506,6 @@ input#fecha-desde{
 	.nav-filtros{
 		margin-top: 5% !important;
 	}
-
 
 	/* Estilos página detalle noticia */
 
@@ -593,6 +602,13 @@ input#fecha-desde{
 		margin-top: 2%;
 		margin-bottom: 10%;
 	}
+	.body-imagen-texto {
+        font-size: 0px;
+    }
+	.container-imagen-texto img {
+        vertical-align: middle;
+        padding-bottom: 20px;
+    }
 	/* estilos barra de filtros */
 	.navbar-brand {
         height: 60px;
@@ -734,6 +750,9 @@ input#fecha-desde{
 		color: #ffffff;
 		height: 30%;
 	}
+	.body-imagen-texto {
+        font-size: 0px;
+    }
 	/* estilos barra de filtros */
 	.navbar-brand-noticias {
         height: 10px;
@@ -1056,6 +1075,7 @@ input#fecha-desde{
 	/* Estilos página Noticias */
 
 	.imagen-categoria{
+		font-size: 35px;
 		margin-bottom: 5%;
 	}
 	.container-imagen-texto {
@@ -1168,6 +1188,9 @@ input#fecha-desde{
 		font-size: 35px;
 		font-weight: 700;
 	}
+	.imagen-texto-grande{
+		font-size: 35px;
+	}
 	.imagen-texto-chica-doble{
 		color: #ffffff;
 		font-family: "Roboto";
@@ -1242,7 +1265,18 @@ input#fecha-desde{
 	.pagination.btn-group{
 		margin-left: 20%;
 	}
-
+	.fc .fc-button .fc-icon {
+    	font-size: 4em;
+	}
+	.fc .fc-button-primary:disabled {
+    	font-size: 2em;
+	}
+	.fc-dayGridMonth-button{
+		font-size: 2em !important;
+	}
+	.fc-listMonth-button{
+		font-size: 2em !important;
+	}
 
 }
 

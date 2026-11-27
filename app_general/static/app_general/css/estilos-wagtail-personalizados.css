@@ -282,6 +282,9 @@ svg.icon.icon-arrow-right.default{
 	color:#2CA9A1;
 	text-decoration:underline;
 }
+.w-mr-1{
+	color:#ffff;
+}
 .form-side__resize-grip{
 	background-color:#333333;
 	color:#ffff;
@@ -334,6 +337,39 @@ a svg.icon.icon-doc-empty.icon{
 a svg.icon.icon-circle-plus.icon{
 	fill:#ffffff !important;
 }
+.icon.icon-bold{
+	fill:#2ca9a1;
+}
+.icon.icon-italic{
+	fill:#2ca9a1;
+}
+.icon.icon-h2{
+	fill:#2ca9a1;
+}
+.icon.icon-h3{
+	fill:#2ca9a1;
+}
+.icon.icon-h4{
+	fill:#2ca9a1;
+}
+.icon.icon-list-ol{
+	fill:#2ca9a1;
+}
+.icon.icon-list-ul{
+	fill:#2ca9a1;
+}
+.icon.icon-minus{
+	fill:#2ca9a1;
+}
+.icon.icon-media{
+	fill:#2ca9a1;
+}
+.icon.icon-link{
+	fill:#2ca9a1;
+}
+.icon.icon-doc-full-inverse{
+	fill:#2ca9a1;
+}
 
 
 /* Estilos página de administración de imágenes */
@@ -355,6 +391,18 @@ svg .icon.icon-list-ul.icon{
 .icon-arrow-right.icon--item-action{
 	fill: #ffffff;
 }
+.icon.icon-resubmit.icon{
+	fill: #ffffff;
+}
+.icon.icon-draft.button-longrunning__icon{
+	fill: #ffffff;
+}
+.icon.icon-upload.button-longrunning__icon{
+	fill: #ffffff;
+}
+.w-preview__size-button{
+	background-color:#ffffff;
+}
 
 
 /* Estilos página root */
@@ -370,8 +418,6 @@ svg .icon.icon-list-ul.icon{
 .w-label-3{
 	color: #1B4F72;
 }
-
-
 .sidebar-nav-toggle--mobile{
 	background-color: #1B4F72;
 }

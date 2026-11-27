@@ -280,6 +280,7 @@ Y también permite trabajar con las imágenes administradas por Wagtail.-->
 							<img src="{{ imagen_noticia.url }}" class="card-imagen-noticias" alt="{{ noticia.title }}">
 						{% endif %}
 					</div>
+
 					<div class="col-md-8">
 						<div class="row">
 							<div class="col-md-12">
@@ -287,19 +288,25 @@ Y también permite trabajar con las imágenes administradas por Wagtail.-->
 									{{noticia.categoria}}
 								</p>
 								<h3 class="card-title-noticias">{{noticia.title}}</h3>
-								<div class="card-text-noticias">
-									{{ noticia.descripcion|richtext }}
-								</div>
-		
+								{% if noticia.descripcion|length <= 100 %}
+									<div class="card-text-noticias">
+										{{ noticia.descripcion|richtext }}
+									</div>
+								{% else %}
+									<div class="card-text-noticias">
+										{{ noticia.descripcion|richtext|slice:":300" }}...
+									</div>
+								{% endif %}
 							</div>
 						</div>
-						<div class="row centrar">
-							<div class="col-md-6">
-							</div>
-							<div class="col-md-6">
-								<a href="{% pageurl noticia %}" class="btn btn-noticias">Ver más...</a>
-							</div>  
+					</div>
+
+					<div class="row centrar">
+						<div class="col-md-6">
 						</div>
+						<div class="col-md-6">
+							<a href="{% pageurl noticia %}" class="btn btn-noticias">Ver más...</a>
+						</div>  
 					</div>
 				</div>
 			</div>

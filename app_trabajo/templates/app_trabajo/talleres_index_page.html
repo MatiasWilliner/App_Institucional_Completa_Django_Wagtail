@@ -44,7 +44,11 @@ Y también permite trabajar con las imágenes administradas por Wagtail.-->
 							<div class="row">
 								<div class="col-md-12">
 									<h3 class="card-title-areas">{{taller.title}}</h3>
-									<p class="card-text-areas">{{taller.descripcion|richtext}}</p>
+									{% if taller.descripcion|length <= 100 %}
+										<p class="card-text-areas">{{taller.descripcion|richtext}}</p>
+									{% else %}
+										<p class="card-text-areas">{{taller.descripcion|richtext|slice:":300" }}...</p>
+									{% endif %}
 								</div>
 							</div>
 							<div class="row centrar">
